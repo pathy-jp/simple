@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Timer – Simple Timer • Support & Privacy</title>
+    <meta name="description"
+        content="Support page and Privacy Policy for Timer – Simple Timer. Contact support at pataky@notthesame.sk." />
+    <meta name="theme-color" content="#000000" />
+    <meta property="og:title" content="Timer – Simple Timer • Support & Privacy" />
+    <meta property="og:description" content="Clean HIIT & interval timer. Support and Privacy Policy." />
+    <meta property="og:type" content="website" />
+    <style>
+        :root {
+            --bg: #0b0b0b;
+            --card: #111214;
+            --muted: #9aa0a6;
+            --text: #e8eaed;
+            --border: #22262a;
+            --accent: #32D74B;
+            /* Apple green */
+            --accent-2: #30e3ca;
+            /* subtle gradient friend */
+            --focus: #5ac8fa;
+            /* iOS blue */
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            padding: 0;
+        }
+
+        html,
+        body {
+            height: 100%;
+        }
+
+        body {
+            margin: 0;
+            background: radial-gradient(1200px 800px at 80% -20%, rgba(48, 227, 202, 0.15), transparent),
+                radial-gradient(1000px 700px at -10% 10%, rgba(50, 215, 75, 0.18), transparent),
+                var(--bg);
+            color: var(--text);
+            font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .wrap {
+            max-width: 980px;
+            margin: 0 auto;
+            padding: 28px 20px 64px;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            padding: 10px 0 18px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .logo {
+            width: 40px;
+            height: 40px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, var(--accent), var(--accent-2));
+            display: grid;
+            place-items: center;
+            font-weight: 800;
+            color: #000;
+            letter-spacing: 0.5px;
+        }
+
+        .title {
+            margin: 0;
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            margin: 0;
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+        .pill {
+            border: 1px solid var(--border);
+            padding: 6px 10px;
+            border-radius: 999px;
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        nav {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: var(--text);
+            opacity: 0.8;
+            border: 1px solid var(--border);
+            padding: 8px 12px;
+            border-radius: 10px;
+        }
+
+        nav a:focus-visible {
+            outline: 2px solid var(--focus);
+            outline-offset: 3px;
+        }
+
+        .hero {
+            display: grid;
+            gap: 14px;
+            padding: 28px 0 8px;
+        }
+
+        .hero h1 {
+            margin: 0;
+            font-size: 34px;
+            line-height: 1.15;
+            letter-spacing: -0.02em;
+        }
+
+        .hero p {
+            margin: 0;
+            color: var(--muted);
+            max-width: 72ch;
+        }
+
+        .cta-row {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-top: 14px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 14px;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+            color: var(--text);
+        }
+
+        .btn-primary {
+            border: none;
+            background: linear-gradient(135deg, var(--accent), var(--accent-2));
+            color: #08110c;
+            font-weight: 700;
+            box-shadow: 0 10px 24px rgba(48, 227, 202, 0.18);
+        }
+
+        .grid {
+            display: grid;
+            gap: 16px;
+            grid-template-columns: 1fr;
+            margin-top: 26px;
+        }
+
+        @media (min-width: 800px) {
+            .grid {
+                grid-template-columns: 1.2fr 1fr;
+            }
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 18px;
+        }
+
+        .card h2 {
+            margin: 0 0 6px;
+            font-size: 18px;
+        }
+
+        .list {
+            margin: 10px 0 0 0;
+            padding: 0 0 0 18px;
+            color: var(--text);
+        }
+
+        .list li {
+            margin: 6px 0;
+        }
+
+        section {
+            margin-top: 36px;
+        }
+
+        section h2 {
+            margin: 0 0 10px;
+            font-size: 22px;
+        }
+
+        section h3 {
+            margin: 18px 0 6px;
+            font-size: 16px;
+            color: var(--text);
+        }
+
+        section p {
+            margin: 8px 0;
+            color: var(--text);
+        }
+
+        .small {
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrap">
+        <header>
+            <div class="brand" aria-label="App identity">
+                <div class="logo" aria-hidden="true">⏱</div>
+                <div>
+                    <p class="title">Timer – Simple Timer</p>
+                    <p class="subtitle">Support & Privacy</p>
+                </div>
+            </div>
+        </header>
+
+        <div class="hero">
+            <h1>We’re here to help.</h1>
+            <p>
+                This page provides support information and the Privacy Policy for <strong>Timer – Simple Timer</strong>,
+                a clean interval & HIIT timer with clear sound cues and no ads.
+            </p>
+            <div class="cta-row">
+                <a class="btn btn-primary"
+                    href="mailto:pataky@notthesame.sk?subject=Timer%20Support&body=Describe%20the%20issue%20and%20your%20device%20model%20(iPhone%20/Android)%2C%20OS%20version%2C%20and%20steps%20to%20reproduce.">
+                    Email Support
+                </a>
+                <p class="pill">No ads • $0.99 one‑time</p>
+            </div>
+        </div>
+
+        <div class="grid" id="support">
+            <div class="card">
+                <h2>Support</h2>
+                <p>For any questions, bug reports, or feature requests, contact:</p>
+                <p><a href="mailto:pataky@notthesame.sk">pataky@notthesame.sk</a></p>
+                <p class="small">Please include your device model, OS version, app version, and a short description of
+                    the steps to reproduce the issue.</p>
+            </div>
+            <div class="card">
+                <h2>Data Safety (Quick Summary)</h2>
+                <ul class="list">
+                    <li>No account required</li>
+                    <li>No personal data collection</li>
+                    <li>No analytics or tracking</li>
+                    <li>No third‑party advertising</li>
+                    <li>Uses audio for brief sound cues during timers</li>
+                </ul>
+            </div>
+        </div>
+
+        <section id="privacy">
+            <h2>Privacy Policy</h2>
+            <p>Effective date: <strong>September 1, 2025</strong></p>
+
+            <h3>Overview</h3>
+            <p>
+                Timer – Simple Timer is designed for focus and privacy. The app does not collect, store, or share
+                personal data.
+                We do not track you and we do not run third‑party ads.
+            </p>
+
+            <h3>Information We Do Not Collect</h3>
+            <p>
+                We do not collect personal identifiers (such as name, email, or IP address), usage analytics, crash
+                logs, location data, contacts, health data, or any other personal information.
+            </p>
+
+            <h3>Permissions & Device Access</h3>
+            <ul class="list">
+                <li><strong>Audio</strong>: Used to play brief sound cues (beeps) for countdowns and interval changes,
+                    including in Silent Mode.</li>
+                <li><strong>Haptics/Vibration</strong> (if available on your device): Used for optional tactile feedback
+                    during timers.</li>
+            </ul>
+            <p>The app works offline and does not require network access to function.</p>
+
+            <h3>Children’s Privacy</h3>
+            <p>
+                The app is not directed to children under 13. We do not knowingly collect personal information from
+                children.
+            </p>
+
+            <h3>Data Sharing</h3>
+            <p>
+                We do not share any data with third parties. There are no third‑party SDKs for analytics or advertising
+                integrated into the app.
+            </p>
+
+            <h3>Your Rights</h3>
+            <p>
+                Because we do not collect personal data, there is nothing to access, correct, or delete within our
+                systems. If you have questions about privacy or your data rights, contact us at
+                <a href="mailto:pataky@notthesame.sk">pataky@notthesame.sk</a>.
+            </p>
+
+            <h3>Changes to This Policy</h3>
+            <p style="margin-bottom: 2rem;">
+                If we change this Privacy Policy, we will update the effective date on this page. Any material changes
+                will be communicated within the app or on this page before they take effect.
+            </p>
+
+            <h3>Contact</h3>
+            <p>
+                For privacy inquiries or support, email <a href="mailto:pataky@notthesame.sk">pataky@notthesame.sk</a>.
+            </p>
+        </section>
+
+        <footer>
+            <div>© <span id="y"></span> Timer – Simple Timer</div>
+            <div class="small">Last updated: September 1, 2025</div>
+        </footer>
+    </div>
+    <script>
+        // update year automatically
+        document.getElementById('y').textContent = String(new Date().getFullYear());
+    </script>
+</body>
+
+</html>
